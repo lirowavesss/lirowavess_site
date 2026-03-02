@@ -1,0 +1,489 @@
+
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>LIROWAVES | Criativos para redes sociais</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+:root{
+  color-scheme: dark;
+  font-family:'Inter', 'Source Sans 3', system-ui, sans-serif;
+  background-color:#0B0B0E;
+}
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+body{
+  background:#07090F;
+  color:#fff;
+  min-height:100vh;
+  line-height:1.6;
+}
+main{
+  display:flex;
+  flex-direction:column;
+  gap:3rem;
+  padding:0 1.5rem 3rem;
+}
+header{
+  padding:1rem 0;
+  border-bottom:1px solid #1E2230;
+}
+.header-inner{
+  max-width:1200px;
+  margin:0 auto;
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:1rem;
+}
+.brand{
+  font-family:'Poppins','Montserrat',sans-serif;
+  font-weight:800;
+  font-size:1rem;
+  letter-spacing:0.08em;
+}
+nav{
+  display:flex;
+  flex-wrap:wrap;
+  gap:0.75rem;
+  font-size:0.95rem;
+}
+nav a{
+  color:#C7C9D1;
+  text-decoration:none;
+  padding:0.35rem 0.75rem;
+  border-radius:999px;
+  transition:color 0.3s ease, background 0.3s ease;
+}
+nav a:focus-visible,
+nav a:hover{
+  color:#fff;
+  background:rgba(255,255,255,0.08);
+}
+.hero{
+  max-width:1200px;
+  margin:0 auto;
+  display:flex;
+  flex-direction:column;
+  gap:1rem;
+  padding:2rem 0;
+}
+.hero h1{
+  font-size:clamp(2rem,4vw,3rem);
+  line-height:1.2;
+  color:#fff;
+}
+.hero p{
+  color:#C7C9D1;
+  font-size:1.1rem;
+  max-width:760px;
+}
+.hero .cta-group{
+  display:flex;
+  flex-wrap:wrap;
+  gap:0.75rem;
+}
+.cta{
+  padding:0.9rem 1.6rem;
+  border-radius:999px;
+  font-weight:600;
+  font-size:1rem;
+  text-decoration:none;
+  text-align:center;
+  min-height:44px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+}
+.cta.primary{
+  background:#FF6B00;
+  color:#fff;
+  border:none;
+}
+.cta.secondary{
+  border:1px solid #FF6B00;
+  color:#FF6B00;
+  background:transparent;
+}
+.section{
+  max-width:1200px;
+  margin:0 auto;
+  display:flex;
+  flex-direction:column;
+  gap:1.5rem;
+}
+.section h2{
+  font-size:1.75rem;
+  color:#fff;
+  font-family:'Poppins','Montserrat',sans-serif;
+  letter-spacing:0.03em;
+}
+.section p{
+  color:#C7C9D1;
+}
+.plans-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:1.5rem;
+}
+.plan-card{
+  border:1px solid #FF6B00;
+  border-radius:10px;
+  padding:1.75rem 1.5rem 2rem;
+  background:#0D111A;
+  position:relative;
+  transition:transform 0.3s ease,box-shadow 0.3s ease;
+}
+.plan-card:hover{
+  transform:translateY(-4px);
+  box-shadow:0 0 20px rgba(255,107,0,0.25);
+}
+.plan-card h3{
+  font-size:1.4rem;
+  margin-bottom:0.2rem;
+}
+.plan-card small{
+  color:#C7C9D1;
+  font-size:0.95rem;
+}
+.plan-card .price{
+  font-size:1.8rem;
+  font-weight:700;
+  margin:1rem 0;
+}
+.plan-card ul{
+  list-style:none;
+  display:flex;
+  flex-direction:column;
+  gap:0.55rem;
+  color:#fff;
+  margin-bottom:1.25rem;
+  padding-left:0;
+  font-size:0.95rem;
+}
+.plan-card li::before{
+  content:'✔';
+  color:#FF6B00;
+  margin-right:0.4rem;
+}
+.plan-card .badge{
+  position:absolute;
+  top:-0.9rem;
+  right:-0.4rem;
+  background:#FF6B00;
+  color:#0B0B0E;
+  font-weight:700;
+  padding:0.3rem 0.9rem;
+  border-radius:999px;
+  font-size:0.85rem;
+  box-shadow:0 0 10px rgba(0,0,0,0.4);
+}
+.plan-card.outlined{
+  border-color:#FF6B00;
+}
+.plan-card .cta{
+  width:100%;
+}
+.plan-card.highlight{
+  background:#11152A;
+}
+.entry-plan{
+  border:1px solid #FF6B00;
+  border-radius:12px;
+  padding:2rem;
+  background:#0D111A;
+  display:flex;
+  flex-direction:column;
+  gap:1rem;
+}
+.entry-plan ul{
+  list-style:none;
+  color:#fff;
+  display:flex;
+  flex-direction:column;
+  gap:0.6rem;
+}
+.entry-plan li::before{
+  content:'✔';
+  color:#FF6B00;
+  margin-right:0.5rem;
+}
+.entry-plan .price{
+  font-size:2rem;
+  font-weight:700;
+}
+.info-grid{
+  display:grid;
+  gap:1rem;
+}
+.info-grid .box{
+  padding:1.25rem;
+  border-radius:10px;
+  background:#0D111A;
+  border:1px solid #1E2230;
+}
+.info-grid p{
+  color:#C7C9D1;
+}
+.how-it-works{
+  display:grid;
+  gap:1rem;
+  color:#C7C9D1;
+}
+.how-it-works article{
+  background:#0D111A;
+  border-radius:10px;
+  padding:1.25rem;
+  border:1px solid #1E2230;
+}
+.how-it-works article h3{
+  margin-bottom:0.35rem;
+  color:#fff;
+  font-size:1.1rem;
+}
+.público{
+  display:flex;
+  gap:1rem;
+  flex-wrap:wrap;
+}
+.público .pill{
+  border:1px solid #1E2230;
+  border-radius:999px;
+  padding:0.65rem 1rem;
+  color:#fff;
+  background:rgba(255,255,255,0.02);
+  font-size:0.95rem;
+  display:flex;
+  align-items:center;
+  gap:0.35rem;
+}
+.faq-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:1rem;
+}
+.faq-card{
+  border-radius:10px;
+  padding:1.25rem;
+  border:1px solid #1E2230;
+  background:#0D111A;
+}
+.faq-card h3{
+  font-size:1.05rem;
+  margin-bottom:0.4rem;
+  color:#fff;
+}
+.contact-actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:0.75rem;
+  align-items:flex-start;
+}
+.section footer{
+  padding-top:2rem;
+}
+footer{
+  border-top:1px solid #1E2230;
+  margin-top:3rem;
+  padding:1.5rem 0;
+  text-align:center;
+  font-size:0.85rem;
+  color:#C7C9D1;
+}
+@media (max-width:640px){
+  nav{
+    justify-content:center;
+  }
+  .hero{
+    padding-top:1rem;
+  }
+  .plan-card,
+  .entry-plan,
+  .how-it-works article,
+  .faq-card{
+    padding:1.25rem;
+  }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="header-inner">
+    <div class="brand">LIROWAVES | CRIATIVOS PARA REDES SOCIAIS</div>
+    <nav aria-label="Menu principal">
+      <a href="#planos">Planos</a>
+      <a href="#como-funciona">Como Funciona</a>
+      <a href="#publico">Para quem é esse serviço?</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <h1>Organize seu Instagram e transforme sua presença digital em uma estrutura profissional.</h1>
+    <p>Vídeos estratégicos para negócios locais que querem se posicionar melhor, aparecer com constância e aumentar suas chances de venda no digital.</p>
+    <div class="cta-group">
+      <a class="cta primary" href="https://tally.so/r/jaBEj9">Quero organizar meu Instagram</a>
+      <a class="cta secondary" href="#planos">Ver planos</a>
+    </div>
+  </section>
+  <section class="section" id="planos">
+    <h2>Planos</h2>
+    <p>Escolha o plano que encaixa com o momento da sua marca e mantenha consistência na produção de vídeos estratégicos.</p>
+    <div class="plans-grid">
+      <article class="plan-card">
+        <h3>Plano Start</h3>
+        <small>Ideal para empresas que querem começar a se organizar no digital.</small>
+        <div class="price">R$ 600 / mês</div>
+        <ul>
+          <li>4 vídeos/mês</li>
+          <li>1 gravação organizada</li>
+          <li>Direcionamento do que falar</li>
+          <li>Edição padronizada</li>
+          <li>Entrega em até 5 dias úteis</li>
+          <li>Contrato mínimo de 2 meses</li>
+        </ul>
+        <a class="cta secondary" href="https://tally.so/r/jaBEj9">Assinar Start</a>
+      </article>
+      <article class="plan-card highlight">
+        <span class="badge">Mais escolhido</span>
+        <h3>Plano Presença Digital</h3>
+        <small>Para transformar o Instagram em canal ativo de captação.</small>
+        <div class="price">R$ 1.100 / mês</div>
+        <ul>
+          <li>8 vídeos/mês</li>
+          <li>Organização por objetivo (autoridade, oferta, bastidor)</li>
+          <li>Direcionamento de ofertas</li>
+          <li>Ajustes estratégicos mensais</li>
+          <li>Prioridade na entrega</li>
+          <li>Contrato mínimo de 2 meses</li>
+        </ul>
+        <a class="cta primary" href="https://tally.so/r/jaBEj9">Assinar Presença Digital</a>
+      </article>
+      <article class="plan-card">
+        <h3>Plano Autoridade Digital</h3>
+        <small>Para dominar o mercado local com consistência.</small>
+        <div class="price">R$ 1.600 / mês</div>
+        <ul>
+          <li>12 vídeos/mês</li>
+          <li>Planejamento mensal</li>
+          <li>Organização do posicionamento</li>
+          <li>Reunião mensal</li>
+          <li>Prioridade máxima</li>
+          <li>Contrato mínimo de 3 meses</li>
+        </ul>
+        <a class="cta secondary" href="https://tally.so/r/jaBEj9">Assinar Autoridade Digital</a>
+      </article>
+    </div>
+  </section>
+  <section class="section">
+    <h2>Quer testar antes de entrar no plano mensal?</h2>
+    <div class="entry-plan">
+      <h3>Plano Conhecer</h3>
+      <p>Uma entrada leve para sentir como a estrutura funciona e já colocar vídeos estratégicos em movimento.</p>
+      <ul>
+        <li>2 vídeos estratégicos</li>
+        <li>1 gravação enxuta</li>
+        <li>Direcionamento simples</li>
+        <li>Entrega rápida</li>
+        <li>Sem contrato</li>
+      </ul>
+      <div class="price">R$ 350 pagamento único</div>
+      <a class="cta primary" href="https://wa.me/5599991459949">Quero testar</a>
+    </div>
+  </section>
+  <section class="section" id="como-funciona">
+    <h2>Como Funciona</h2>
+    <div class="how-it-works">
+      <article>
+        <h3>Diagnóstico rápido</h3>
+        <p>Alinhamos objetivo, público e prioridades em 10–15 minutos.</p>
+      </article>
+      <article>
+        <h3>Roteirização simples</h3>
+        <p>Definimos tópicos, ganchos e chamadas em linguagem direta.</p>
+      </article>
+      <article>
+        <h3>Gravação organizada</h3>
+        <p>Sessão guiada com orientações de enquadramento e tempo; gravação em bloco.</p>
+      </article>
+      <article>
+        <h3>Edição padronizada</h3>
+        <p>Cortes, legendas e identidade aplicados; formatos para Feed, Reels e Stories.</p>
+      </article>
+      <article>
+        <h3>Publicação sugerida</h3>
+        <p>Calendário básico com ordem, frequência e horários recomendados.</p>
+      </article>
+    </div>
+  </section>
+  <section class="section">
+    <h2 id="importante">O Que Você Precisa Saber</h2>
+    <div class="info-grid">
+      <div class="box">
+        <p>Não prometemos milagres ou vendas garantidas. Nosso trabalho é organizar sua comunicação, estruturar seus vídeos e melhorar sua presença digital. Resultados vêm com consistência, posicionamento e continuidade.</p>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="publico">
+    <h2>Para quem é esse serviço?</h2>
+    <div class="público">
+      <span class="pill">✔ Restaurantes</span>
+      <span class="pill">✔ Lojas e comércios locais</span>
+      <span class="pill">✔ Padarias</span>
+      <span class="pill">✔ Clínicas</span>
+      <span class="pill">✔ Negócios que já usam Instagram</span>
+      <span class="pill">✔ Empresas que querem melhorar sua presença digital</span>
+    </div>
+  </section>
+  <section class="section" id="faq">
+    <h2>FAQ</h2>
+    <div class="faq-grid">
+      <article class="faq-card">
+        <h3>Prazos de entrega</h3>
+        <p>A entrega segue um cronograma mensal e prioriza a sequência planejada conforme o plano.</p>
+      </article>
+      <article class="faq-card">
+        <h3>Como funciona a gravação</h3>
+        <p>Roteiro prévio, ambiente alinhado e checklist para rapidez e qualidade.</p>
+      </article>
+      <article class="faq-card">
+        <h3>Formatos entregues e direitos de uso</h3>
+        <p>Versões para Feed, Reels e Stories; direitos liberados para distribuição digital da marca.</p>
+      </article>
+      <article class="faq-card">
+        <h3>Cancelamento e multa</h3>
+        <p>Cancelamento antes do prazo mínimo contratado implica multa de 20% do valor total contratado. Ex.: plano de 2 meses a R$ 600/mês = total R$ 1.200; multa 20% = R$ 240.</p>
+      </article>
+    </div>
+  </section>
+  <section class="section" id="contato">
+    <h2>Contato</h2>
+    <p>Converse com nosso time e alinhe o próximo passo para estruturar seus vídeos com consistência.</p>
+    <div class="contact-actions">
+      <a class="cta primary" href="https://wa.me/5599991459949?text=Ol%C3%A1,%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20seus%20servi%C3%A7os,%20pode%20me%20direcionar?">Falar com especialista</a>
+      <a class="cta secondary" href="#planos">Agendar primeira gravação</a>
+    </div>
+  </section>
+</main>
+<footer>
+  LIROWAVES ® 2026 — Todos os Direitos Reservados
+</footer>
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor=>{
+  anchor.addEventListener('click',function(e){
+    const target=document.querySelector(this.getAttribute('href'));
+    if(target){
+      e.preventDefault();
+      target.scrollIntoView({behavior:'smooth',block:'start'});
+    }
+  });
+});
+</script>
+</body>
+</html>
